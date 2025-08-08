@@ -1,0 +1,32 @@
+# Environnement virtuel
+venv/
+env/
+ENV/
+
+# Django
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+.env
+local_settings.py
+
+# Machine Learning models (pour plus tard)
+*.pkl
+*.joblib
+*.model
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
